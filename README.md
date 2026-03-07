@@ -11,20 +11,6 @@ Il permet d'effectuer des opérations CRUD (Créer, Lire) sur une base de donné
 - Base de données H2 (en mémoire)
 - Maven
 
-##  Structure du projethafsaJPA/
-├── src/
-│ ├── main/
-│ │ ├── java/
-│ │ │ └── com/
-│ │ │ └── exampleH/
-│ │ │ └── model/
-│ │ │ ├── App.java
-│ │ │ └── Produit.java
-│ │ └── resources/
-│ │ └── META-INF/
-│ │ └── persistence.xml
-├── pom.xml
-└── README.md
 ##  Comment exécuter le projet
 
 ### Prérequis
